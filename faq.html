@@ -1,0 +1,506 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Frequently Asked Questions | Purple Taxi Service Coimbatore</title>
+
+    <meta name="description"
+        content="Find answers about Purple Taxi Service Coimbatore bookings, independent drivers, vehicle availability, fares, payments and cancellations.">
+
+    <meta name="theme-color" content="#700c0c">
+
+    <link rel="canonical" href="https://purpletaxi.co.in/faq.html">
+    <link rel="icon" type="image/png" href="images/PurpleTaxiFavicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="faq.css">
+
+    <style>
+        /* FAQ PAGE */
+        .faq-page {
+            background: #f8f6ef;
+            min-height: 100vh;
+            padding: 75px 20px;
+        }
+
+        .faq-container {
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .faq-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .faq-heading .eyebrow {
+            color: #8f2525;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .faq-heading h1 {
+            color: #3b0808;
+            font-size: clamp(32px, 5vw, 48px);
+            margin: 15px 0;
+        }
+
+        .faq-heading h1 span {
+            color: #8f2525;
+        }
+
+        .faq-heading p {
+            color: #747c75;
+            line-height: 1.8;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .faq-category {
+            color: #700c0c;
+            font-size: 19px;
+            margin: 35px 0 16px;
+            font-weight: 700;
+        }
+
+        .faq-item {
+            background: #fffdf8;
+            border: 1px solid #e5e2d8;
+            border-radius: 12px;
+            margin-bottom: 13px;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+        .faq-item[open] {
+            border-color: #b66b43;
+            box-shadow: 0 8px 25px rgba(55, 8, 8, 0.07);
+        }
+
+        .faq-item summary {
+            list-style: none;
+            cursor: pointer;
+            padding: 21px 24px;
+            color: #3b0808;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+        }
+
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-item summary::after {
+            content: "+";
+            color: #8f2525;
+            font-size: 25px;
+            flex-shrink: 0;
+        }
+
+        .faq-item[open] summary::after {
+            content: "−";
+            color: #b66b43;
+        }
+
+        .faq-answer {
+            padding: 0 24px 22px;
+            color: #62665f;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .faq-answer a {
+            color: #700c0c;
+            font-weight: 700;
+        }
+
+        .faq-contact {
+            margin-top: 50px;
+            padding: 35px 25px;
+            text-align: center;
+            background: linear-gradient(135deg, #700c0c, #3b0808);
+            border-radius: 16px;
+            color: #fffdf8;
+        }
+
+        .faq-contact h2 {
+            margin-bottom: 12px;
+        }
+
+        .faq-contact p {
+            color: #f2dfd0;
+            line-height: 1.7;
+            margin-bottom: 22px;
+        }
+
+        .faq-contact a {
+            display: inline-block;
+            background: #e5b58d;
+            color: #3b0808;
+            padding: 13px 25px;
+            border-radius: 7px;
+            text-decoration: none;
+            font-weight: 700;
+            margin: 5px;
+        }
+
+        .faq-back {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .faq-back a {
+            color: #700c0c;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .faq-page {
+                padding: 50px 15px;
+            }
+
+            .faq-heading {
+                margin-bottom: 32px;
+            }
+
+            .faq-item summary {
+                padding: 18px;
+                font-size: 14px;
+            }
+
+            .faq-answer {
+                padding: 0 18px 18px;
+                font-size: 14px;
+            }
+
+            .faq-contact {
+                padding: 28px 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>TAXI BOOKING &amp; TRAVEL ASSISTANCE IN COIMBATORE</p>
+        <a href="tel:+917871483345">Call: +91 78714 83345</a>
+    </div>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="index.html#home" class="brand">
+                <img
+                    src="images/PurpleTaxiLogo.png"
+                    alt="Purple Taxi Service Coimbatore"
+                    class="header-logo"
+                >
+            </a>
+
+            <ul class="nav-menu">
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#services">Our Services</a></li>
+                <li><a href="index.html#fleet">Vehicle Categories</a></li>
+                <li><a href="index.html#about">Our Story</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+
+            <a href="index.html#booking" class="nav-button">
+                Plan Your Ride ↗
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- FAQ CONTENT -->
+    <main class="faq-page">
+
+        <div class="faq-container">
+
+            <div class="faq-heading">
+                <span class="eyebrow">HELP &amp; INFORMATION</span>
+
+                <h1>
+                    Frequently Asked <span>Questions.</span>
+                </h1>
+
+                <p>
+                    Find answers to common questions about taxi
+                    booking requests, driver availability, vehicle
+                    categories, trip fares and travel assistance
+                    with Purple Taxi Service.
+                </p>
+            </div>
+
+            <!-- BOOKING -->
+            <h2 class="faq-category">Booking &amp; Reservations</h2>
+
+            <details class="faq-item">
+                <summary>How can I book a taxi with Purple Taxi Service?</summary>
+                <div class="faq-answer">
+                    You can submit your travel details through our
+                    website booking form or contact us by phone or
+                    WhatsApp. We will coordinate with independent
+                    drivers to check availability for your journey.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Is my booking confirmed immediately after submitting the form?</summary>
+                <div class="faq-answer">
+                    No. Submitting the form creates a booking request,
+                    not a confirmed reservation. Your booking is
+                    confirmed only after an available independent
+                    driver accepts the request and we communicate
+                    confirmation to you.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>How will I know whether my booking is confirmed?</summary>
+                <div class="faq-answer">
+                    We will communicate the booking confirmation
+                    after an independent driver accepts your request.
+                    Please wait for our confirmation before treating
+                    your journey as reserved.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>What information should I provide when booking?</summary>
+                <div class="faq-answer">
+                    Please provide your name, contact number, pickup
+                    location, destination, travel date and preferred
+                    pickup time. Accurate details help us coordinate
+                    your request.
+                </div>
+            </details>
+
+            <!-- DRIVERS AND FARES -->
+            <h2 class="faq-category">Drivers, Fares &amp; Payments</h2>
+
+            <details class="faq-item">
+                <summary>Does Purple Taxi Service own its own vehicles?</summary>
+                <div class="faq-answer">
+                    No. Purple Taxi Service is a taxi booking and
+                    coordination service. We coordinate with
+                    independent taxi drivers who provide the
+                    transportation for accepted journeys.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Who collects the taxi fare?</summary>
+                <div class="faq-answer">
+                    The trip fare is payable directly by the customer
+                    to the assigned independent driver. Purple Taxi
+                    Service does not collect the trip fare.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Does Purple Taxi Service charge a booking fee?</summary>
+                <div class="faq-answer">
+                    No. Purple Taxi Service does not charge a separate
+                    booking or coordination fee. The trip fare is
+                    payable directly to the assigned independent driver.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>How much will my taxi journey cost?</summary>
+                <div class="faq-answer">
+                    Trip fares depend on the requested journey and
+                    the arrangements confirmed with the independent
+                    driver. Please confirm the applicable fare before
+                    proceeding with your journey.
+                </div>
+            </details>
+
+            <!-- VEHICLES AND TRAVEL -->
+            <h2 class="faq-category">Vehicles &amp; Travel Services</h2>
+
+            <details class="faq-item">
+                <summary>What vehicle categories can I request?</summary>
+                <div class="faq-answer">
+                    You can request categories such as Sedan,
+                    Sedan Prime Plus, SUV, SUV Prime Plus and
+                    Tempo Traveller. The requested category is
+                    subject to driver and vehicle availability.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Do you provide local taxi services in Coimbatore?</summary>
+                <div class="faq-answer">
+                    You can submit requests for local journeys
+                    within Coimbatore. We will check availability
+                    with independent drivers.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I request airport transfers?</summary>
+                <div class="faq-answer">
+                    Yes. You can request airport pickup and
+                    drop-off journeys by providing your pickup
+                    details, destination and preferred travel time.
+                    Availability must be confirmed.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Do you accept outstation and round-trip requests?</summary>
+                <div class="faq-answer">
+                    Yes. You can submit requests for outstation
+                    and round-trip journeys. Driver availability
+                    and trip arrangements are subject to confirmation.
+                </div>
+            </details>
+
+            <!-- CANCELLATIONS -->
+            <h2 class="faq-category">Changes &amp; Cancellations</h2>
+
+            <details class="faq-item">
+                <summary>Can I change my pickup location or travel time?</summary>
+                <div class="faq-answer">
+                    Please contact us as soon as possible if you
+                    need to change your travel details. Changes
+                    are subject to coordination and confirmation
+                    with the assigned independent driver.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>How can I cancel a booking request?</summary>
+                <div class="faq-answer">
+                    Contact Purple Taxi Service by phone or
+                    WhatsApp to communicate your cancellation.
+                    Please refer to our
+                    <a href="cancellation-refund-policy.html">
+                        Cancellation &amp; Refund Policy
+                    </a>
+                    for the applicable terms.
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary>Where can I read your booking terms and privacy policy?</summary>
+                <div class="faq-answer">
+                    You can read our
+                    <a href="terms-and-conditions.html">
+                        Terms &amp; Conditions
+                    </a>
+                    and
+                    <a href="privacy-policy.html">
+                        Privacy Policy
+                    </a>
+                    on our website.
+                </div>
+            </details>
+
+            <!-- CONTACT -->
+            <section class="faq-contact">
+
+                <h2>Still Have Questions?</h2>
+
+                <p>
+                    Contact Purple Taxi Service for assistance
+                    with your taxi booking request.
+                </p>
+
+                <a href="tel:+917871483345">
+                    Call Us
+                </a>
+
+                <a href="https://wa.me/917871483345"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    WhatsApp Us
+                </a>
+
+            </section>
+
+            <div class="faq-back">
+                <a href="index.html">← Back to Purple Taxi Homepage</a>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+                <a href="index.html#home" class="brand">
+                    <img
+                        src="images/PurpleTaxiLogo.png"
+                        alt="Purple Taxi Service"
+                        class="header-logo"
+                    >
+                </a>
+
+                <p>
+                    Your taxi booking and travel coordination
+                    service in Coimbatore. We help you arrange
+                    journeys through independent drivers.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>EXPLORE</h3>
+                <a href="index.html#home">Home</a>
+                <a href="index.html#services">Our Services</a>
+                <a href="index.html#fleet">Vehicle Categories</a>
+                <a href="index.html#about">Our Story</a>
+                <a href="faq.html">FAQ</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>CONTACT</h3>
+                <a href="tel:+917871483345">+91 78714 83345</a>
+                <a href="https://wa.me/917871483345"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    WhatsApp Us
+                </a>
+                <a href="index.html#booking">Request a Booking</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>LEGAL</h3>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                <a href="terms-and-conditions.html">Terms &amp; Conditions</a>
+                <a href="cancellation-refund-policy.html">
+                    Cancellation &amp; Refund Policy
+                </a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>
+                    &copy; 2026 Purple Taxi Service.
+                    All rights reserved.
+                </p>
+                <a href="#">Back to top ↑</a>
+            </div>
+        </div>
+
+    </footer>
+
+</body>
+</html>
