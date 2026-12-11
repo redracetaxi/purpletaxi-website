@@ -126,9 +126,9 @@ section {
 }
 
 .announcement-bar span {
-  color: var(--emerald);
+    color: #f2c45a;
+    font-weight: 700;
 }
-
 .announcement-bar p {
   margin: 0;
 }
@@ -198,13 +198,12 @@ section {
 }
 
 .brand-name small {
-    color: var(--shadow-hover);
+    color: var(--muted);
     font-size: 9px;
     letter-spacing: 2px;
     text-transform: uppercase;
     margin-top: 3px;
 }
-
 .nav-menu {
   display: flex;
   align-items: center;
@@ -465,7 +464,7 @@ section {
 }
 
 .benefit-item p {
-  color: var(--shadow-hover);
+  color: var(--muted);
   font-size: 11px;
 }
 
@@ -498,7 +497,7 @@ section {
 .section-heading > p {
   max-width: 570px;
   margin: 17px auto 0;
-  color: var(--shadow-hover);
+  color: var(--muted);
   font-size: 14px;
 }
 
@@ -589,7 +588,7 @@ section {
 }
 
 .service-card p {
-  color: var(--shadow-hover);
+  color: var(--muted);
   font-size: 13px;
   line-height: 1.9;
 }
@@ -707,7 +706,7 @@ section {
 }
 
 .booking-copy > p {
-  color: var(--shadow-hover);
+  color: var(--muted);
   font-size: 14px;
 }
 
@@ -1111,238 +1110,6 @@ section {
 }
 
 
-/* ==========================================
-   PURPLE TAXI - PREMIUM ABOUT SECTION
-   Consistent Burgundy, Ivory and Copper Theme
-========================================== */
-
-.about-section {
-    width: 100%;
-    padding: 85px 6%;
-    background: linear-gradient(135deg, #F8F6EF, #F0EAE0);
-    box-sizing: border-box;
-}
-
-.about-container {
-    max-width: 1150px;
-    margin: auto;
-    text-align: center;
-}
-
-.about-label {
-    display: inline-block;
-    padding: 9px 20px;
-    background: #F1E2D5;
-    color: #700C0C;
-    border: 1px solid #E5B58D;
-    border-radius: 30px;
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    margin-bottom: 18px;
-}
-
-.about-container > h2 {
-    color: #3B0808;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 39px;
-    font-weight: 700;
-    line-height: 1.3;
-    margin: 0 0 20px;
-}
-
-.about-container > h2 span {
-    color: #700C0C;
-}
-
-.about-intro {
-    max-width: 780px;
-    margin: 0 auto 45px;
-    color: #747C75;
-    font-size: 17px;
-    line-height: 1.9;
-}
-
-.about-content {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 24px;
-    text-align: left;
-}
-
-.about-card {
-    padding: 32px 27px;
-    background: #FFFDF8;
-    border: 1px solid #E5E2D8;
-    border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(55, 8, 8, 0.07);
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease,
-                border-color 0.3s ease;
-}
-
-.about-card:hover {
-    transform: translateY(-7px);
-    border-color: #E5B58D;
-    box-shadow: 0 16px 35px rgba(55, 8, 8, 0.13);
-}
-
-.about-card h3 {
-    color: #700C0C;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 21px;
-    margin: 0 0 15px;
-}
-
-.about-card p {
-    color: #747C75;
-    font-size: 15px;
-    line-height: 1.8;
-    margin: 0;
-}
-
-.about-cta {
-    margin-top: 45px;
-    padding: 38px 25px;
-    border: 1px solid rgba(229, 181, 141, 0.35);
-    border-radius: 18px;
-    background: linear-gradient(135deg, #700C0C, #3B0808);
-    color: #FFFFFF;
-    box-shadow: 0 15px 35px rgba(55, 8, 8, 0.14);
-}
-
-.about-cta h3 {
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 25px;
-    margin: 0 0 10px;
-}
-
-.about-cta p {
-    color: rgba(255, 255, 255, 0.82);
-    font-size: 15px;
-    margin-bottom: 24px;
-}
-
-.about-buttons {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.about-buttons a {
-    display: inline-block;
-    min-width: 135px;
-    padding: 13px 24px;
-    border: 1px solid #E5B58D;
-    border-radius: 7px;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: 700;
-    transition: all 0.3s ease;
-}
-
-.about-call-btn {
-    background: #E5B58D;
-    color: #3B0808;
-}
-
-.about-whatsapp-btn {
-    background: transparent;
-    color: #FFFFFF;
-}
-
-.about-buttons a:hover {
-    transform: translateY(-3px);
-    background: #FFFFFF;
-    border-color: #FFFFFF;
-    color: #3B0808;
-}
-
-/* TABLET */
-
-@media screen and (max-width: 900px) {
-    .about-section {
-        padding: 65px 5%;
-    }
-
-    .about-content {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .about-container > h2 {
-        font-size: 33px;
-    }
-}
-
-/* MOBILE */
-
-@media screen and (max-width: 600px) {
-    .about-section {
-        padding: 50px 18px;
-    }
-
-    .about-container > h2 {
-        font-size: 28px;
-    }
-
-    .about-intro {
-        font-size: 15px;
-        margin-bottom: 30px;
-    }
-
-    .about-content {
-        grid-template-columns: 1fr;
-        gap: 17px;
-    }
-
-    .about-card {
-        padding: 25px 22px;
-    }
-
-    .about-card h3 {
-        font-size: 19px;
-    }
-
-    .about-card p {
-        font-size: 14px;
-    }
-
-    /* ABOUT SECTION - PREMIUM CTA BOX */
-
-.about-cta {
-    background: linear-gradient(
-        135deg,
-        #E5B58D 0%,
-        #F1D0B5 100%
-    );
-
-    color: #3B0808;
-    padding: 45px 30px;
-    border-radius: 20px;
-    text-align: center;
-    border: 1px solid #D9A47B;
-    box-shadow: 0 15px 35px rgba(59, 8, 8, 0.10);
-}
-
-.about-cta h2 {
-    color: #3B0808;
-    margin-bottom: 15px;
-}
-
-.about-cta p {
-    color: #3B0808;
-    margin-bottom: 25px;
-}
-    .about-buttons {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .about-buttons a {
-        text-align: center;
-    }
-}
 
 /* Booking */
 .booking-panel {
@@ -1360,14 +1127,12 @@ section {
 }
 
 .booking-panel-heading h3 {
-    color: var(--premiumpurple);
+    color: var(--emerald-dark);
     font-family: Georgia, serif;
     font-size: 28px;
-    font-weight: 500;
-     text-align: center;
     font-weight: bold;
+    text-align: center;
 }
-
 .booking-panel-heading p {
     color: var(--muted);
     font-size: 12px;
@@ -2284,127 +2049,134 @@ section {
     font-size: 13px;
 }
 
+
+
+
 /* ==========================================
-   PURPLE TAXI - PREMIUM POLICY PAGE DESIGN
+   PURPLE TAXI - POLICY PAGES
+   Privacy | Cancellation & Refund | Terms
 ========================================== */
 
 .policy-page {
-    width: 90%;
-    max-width: 950px;
-    margin: 65px auto;
-    padding: 48px 55px;
-    background: #ffffff;
-    color: #414052;
-    border: 1px solid #eee8f5;
-    border-radius: 18px;
-    box-shadow: 0 15px 45px rgba(65, 25, 95, 0.10);
+    width: min(100% - 40px, 1000px);
+    margin: 55px auto;
+    padding: 55px 65px;
     box-sizing: border-box;
-    position: relative;
-    overflow: hidden;
+    background: #fffdf8;
+    border: 1px solid #e5b58d;
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(59, 8, 8, 0.07);
+    color: #4d4642;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.85;
 }
-
-/* Top decorative purple line */
-
-.policy-page::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 6px;
-    background: linear-gradient(
-        90deg,
-        #401263,
-        #8738b5,
-        #c18be5
-    );
-}
-
-/* Main heading */
 
 .policy-page h1 {
-    color: #971616;
-    font-size: 36px;
-    font-weight: 800;
-    line-height: 1.3;
-    margin: 0 0 15px;
-    letter-spacing: -0.7px;
+    margin: 0 0 30px;
+    padding-bottom: 20px;
+    color: #3b0808;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(30px, 4vw, 40px);
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    border-bottom: 2px solid #e5b58d;
 }
-
-/* Last updated text */
-
-.policy-page > p:first-of-type {
-    display: inline-block;
-    padding: 8px 15px;
-    background: #f5effa;
-    color: #414052;
-    border-radius: 30px;
-    font-size: 13px;
-    font-weight: 600;
-}
-
-/* Section headings */
 
 .policy-page h2 {
-    color: #350909;
-    font-size: 21px;
+    margin: 35px 0 14px;
+    color: #700c0c;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
     font-weight: 700;
     line-height: 1.4;
-    margin-top: 34px;
-    margin-bottom: 13px;
-    padding-left: 14px;
-    border-left: 4px solid #873bb1;
 }
 
-/* Paragraph content */
+.policy-page h3 {
+    margin: 24px 0 10px;
+    color: #3b0808;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.5;
+}
 
 .policy-page p {
-    color: #626071;
-    font-size: 16px;
+    margin: 0 0 18px;
+    color: #625b56;
+    font-size: 15px;
     line-height: 1.9;
-    margin-bottom: 17px;
-    text-align: left;
 }
 
-/* Links and buttons */
+.policy-page ul,
+.policy-page ol {
+    margin: 12px 0 22px;
+    padding-left: 26px;
+    color: #625b56;
+}
+
+.policy-page li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+    line-height: 1.8;
+}
+
+.policy-page li::marker {
+    color: #700c0c;
+}
+
+.policy-page strong,
+.policy-page b {
+    color: #3b0808;
+    font-weight: 700;
+}
 
 .policy-page a {
-    display: inline-block;
-    margin-top: 28px;
-    padding: 14px 28px;
-    background: linear-gradient(135deg,#350909 , #aa1818);
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 15px;
-    font-weight: 700;
-    letter-spacing: 0.3px;
-    border-radius: 8px;
-    box-shadow: 0 7px 18px rgba(89, 34, 126, 0.22);
-    transition: all 0.3s ease;
+    color: #700c0c;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-color: #e5b58d;
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
 }
 
 .policy-page a:hover {
-    background: linear-gradient(135deg, #350909, #aa1818);
-    transform: translateY(-3px);
-    box-shadow: 0 10px 23px rgba(89, 34, 126, 0.30);
+    color: #a34b36;
 }
 
-/* Text selection */
-
-.policy-page ::selection {
-    background: #71369b;
-    color: #ffffff;
+.policy-page hr {
+    margin: 28px 0;
+    border: 0;
+    border-top: 1px solid #ead8c8;
 }
 
-/* ==========================================
-   TABLET RESPONSIVE DESIGN
-========================================== */
+.policy-page table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+    overflow-wrap: anywhere;
+}
 
-@media screen and (max-width: 900px) {
+.policy-page th,
+.policy-page td {
+    padding: 13px 15px;
+    border: 1px solid #ead8c8;
+    text-align: left;
+    vertical-align: top;
+}
+
+.policy-page th {
+    background: #f3e8dc;
+    color: #3b0808;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
     .policy-page {
-        width: 92%;
-        padding: 38px 32px;
-        margin: 40px auto;
+        width: calc(100% - 30px);
+        margin: 35px auto;
+        padding: 38px 30px;
+        border-radius: 16px;
     }
 
     .policy-page h1 {
@@ -2412,75 +2184,56 @@ section {
     }
 
     .policy-page h2 {
-        font-size: 20px;
+        margin-top: 29px;
+        font-size: 21px;
     }
 }
 
-/* ==========================================
-   MOBILE RESPONSIVE DESIGN
-========================================== */
-
-@media screen and (max-width: 600px) {
+/* MOBILE */
+@media (max-width: 480px) {
     .policy-page {
-        width: 94%;
-        margin: 20px auto;
-        padding: 30px 20px;
-        border-radius: 13px;
-    }
-
-    .policy-page h1 {
-        font-size: 26px;
-        line-height: 1.35;
-        letter-spacing: -0.3px;
-    }
-
-    .policy-page h2 {
-        font-size: 18px;
-        margin-top: 27px;
-        margin-bottom: 10px;
-        padding-left: 11px;
-    }
-
-    .policy-page p {
+        width: calc(100% - 24px);
+        margin: 22px auto;
+        padding: 28px 20px;
+        border-radius: 14px;
         font-size: 14px;
         line-height: 1.8;
-        margin-bottom: 14px;
-    }
-
-    .policy-page > p:first-of-type {
-        font-size: 12px;
-        padding: 7px 12px;
-    }
-
-    .policy-page a {
-        display: block;
-        width: fit-content;
-        max-width: 100%;
-        padding: 13px 22px;
-        font-size: 14px;
-    }
-}
-
-/* Small mobile screens */
-
-@media screen and (max-width: 380px) {
-    .policy-page {
-        padding: 25px 16px;
     }
 
     .policy-page h1 {
-        font-size: 23px;
+        margin-bottom: 23px;
+        padding-bottom: 16px;
+        font-size: 27px;
+        line-height: 1.3;
     }
 
     .policy-page h2 {
-        font-size: 17px;
+        margin-top: 26px;
+        margin-bottom: 10px;
+        font-size: 19px;
     }
 
     .policy-page p {
+        margin-bottom: 15px;
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .policy-page ul,
+    .policy-page ol {
+        padding-left: 22px;
+    }
+
+    .policy-page li {
+        margin-bottom: 9px;
+    }
+
+    .policy-page th,
+    .policy-page td {
+        padding: 9px;
         font-size: 13px;
     }
 }
-
 /* =====================================
    PURPLE TAXI - PREMIUM ABOUT SECTION
 ===================================== */
@@ -2700,3 +2453,486 @@ section {
     transform: translateY(-3px);
     box-shadow: 0 8px 18px rgba(59, 8, 8, 0.15);
 }
+
+
+/* ==========================================
+   ABOUT SECTION - DESKTOP AND MOBILE
+========================================== */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image {
+    position: relative;
+    min-width: 0;
+}
+
+.about-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.about-copy {
+    min-width: 0;
+    width: 100%;
+}
+
+.about-copy h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.about-copy p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.85;
+    margin-bottom: 16px;
+    overflow-wrap: break-word;
+}
+.about-points {
+    display: grid;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.about-points div {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.6;
+}
+
+.about-points div span {
+    flex-shrink: 0;
+    color: #700c0c;
+    font-weight: 700;
+}
+
+.about-copy .button {
+    display: inline-flex;
+    justify-content: center;
+    max-width: 100%;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .about-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .about-image img {
+        height: 380px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .about-image img {
+        height: auto;
+        max-height: 350px;
+        aspect-ratio: 16 / 10;
+    }
+
+    .about-copy h2 {
+        font-size: clamp(29px, 8vw, 38px);
+    }
+
+    .about-copy p {
+        font-size: 14px;
+    }
+
+    .about-copy .button {
+        width: 100%;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+    .about-section {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .about-copy h2 {
+        font-size: 28px;
+    }
+
+    .about-copy p {
+        font-size: 13px;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 768px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .about-content h2 {
+        font-size: clamp(28px, 8vw, 38px);
+        line-height: 1.2;
+    }
+
+    .about-content p {
+        font-size: 14px;
+    }
+
+    .about-points {
+        gap: 10px;
+    }
+
+    .about-content .button {
+        display: inline-flex;
+        max-width: 100%;
+        justify-content: center;
+    }
+}
+
+/* ==========================================
+   PURPLE TAXI - FINAL ABOUT SECTION STYLES
+   Burgundy, Ivory and Copper Theme
+========================================== */
+
+/* Main About section */
+.about-section {
+    width: 100%;
+    padding: 85px 6%;
+    background: linear-gradient(135deg, #f8f6ef, #f0eae0);
+}
+
+/* First About section: image and text */
+.about-layout {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image {
+    position: relative;
+    min-width: 0;
+}
+
+.about-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.about-copy {
+    min-width: 0;
+    width: 100%;
+}
+
+.about-copy h2 {
+    color: #3b0808;
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.about-copy h2 span {
+    color: #700c0c;
+}
+
+.about-copy p {
+    color: #625653;
+    font-size: 15px;
+    line-height: 1.85;
+    margin-bottom: 16px;
+}
+
+.about-points {
+    display: grid;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.about-points div {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.about-points div span {
+    flex-shrink: 0;
+    color: #700c0c;
+    font-weight: 700;
+}
+
+.about-copy .button {
+    display: inline-flex;
+    justify-content: center;
+    max-width: 100%;
+}
+
+/* Second About section: values container */
+.about-container {
+    width: 100%;
+    max-width: 1150px;
+    margin: 85px auto 0;
+    padding: 45px 35px;
+    text-align: center;
+    background: #f8f3ed;
+    border: 1px solid #e5b58d;
+    border-radius: 20px;
+}
+
+/* WHAT GUIDES US label - no button appearance */
+.about-container .about-label {
+    display: inline-block;
+    padding: 0;
+    margin-bottom: 15px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    color: #700c0c;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2.5px;
+}
+
+/* Values heading */
+.about-container > h2 {
+    margin: 0 0 35px;
+    color: #3b0808;
+    font-family: Georgia, serif;
+    font-size: 39px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+.about-container > h2 span {
+    color: #700c0c;
+}
+
+/* Three value cards */
+.about-content {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    text-align: left;
+}
+
+.about-card {
+    min-width: 0;
+    padding: 32px 27px;
+    background: #fffdf8;
+    border: 1px solid #e5e2d8;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(55, 8, 8, 0.07);
+    transition: transform 300ms ease, box-shadow 300ms ease;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 35px rgba(55, 8, 8, 0.13);
+}
+
+.about-card h3 {
+    margin-bottom: 15px;
+    color: #700c0c;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+.about-card p {
+    margin: 0;
+    color: #625653;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* About contact box */
+.about-cta {
+    margin-top: 40px;
+    padding: 38px 25px;
+    border: 1px solid #e5b58d;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #700c0c, #3b0808);
+    color: #ffffff;
+    text-align: center;
+}
+
+.about-cta h3 {
+    margin-bottom: 10px;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: 25px;
+}
+
+.about-cta p {
+    margin-bottom: 24px;
+    color: #f5e8df;
+    font-size: 15px;
+}
+
+.about-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.about-buttons a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 145px;
+    padding: 13px 24px;
+    border: 1px solid #e5b58d;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 300ms ease;
+}
+
+.about-call-btn {
+    background: #e5b58d;
+    color: #3b0808;
+}
+
+.about-whatsapp-btn {
+    background: #e5b58d;
+    color: #3b0808;
+}
+
+.about-buttons a:hover {
+    transform: translateY(-3px);
+    background: #ffffff;
+    color: #3b0808;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+    .about-section {
+        padding: 65px 5%;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .about-image img {
+        height: 380px;
+    }
+
+    .about-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-container > h2 {
+        font-size: 33px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .about-section {
+        padding: 55px 18px;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .about-image img {
+        height: auto;
+        max-height: 350px;
+        aspect-ratio: 16 / 10;
+    }
+
+    .about-copy h2 {
+        font-size: clamp(29px, 8vw, 38px);
+    }
+
+    .about-copy p {
+        font-size: 14px;
+    }
+
+    .about-copy .button {
+        width: 100%;
+    }
+
+    .about-container {
+        margin-top: 50px;
+        padding: 30px 18px;
+        border-radius: 15px;
+    }
+
+    .about-container > h2 {
+        font-size: 29px;
+        margin-bottom: 25px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .about-card {
+        padding: 25px 22px;
+    }
+
+    .about-cta {
+        margin-top: 30px;
+        padding: 30px 18px;
+    }
+
+    .about-cta h3 {
+        font-size: 21px;
+    }
+
+    .about-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .about-buttons a {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 380px) {
+    .about-section {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .about-container {
+        padding: 25px 14px;
+    }
+
+    .about-copy h2 {
+        font-size: 28px;
+    }
+
+    .about-copy p {
+        font-size: 13px;
+    }
+}
+

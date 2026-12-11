@@ -334,15 +334,11 @@ const API_URL =
 
         
 showMessage(
-  "Your booking has been saved successfully. Opening WhatsApp...",
+  "Your booking request has been saved successfully. Please share the details on WhatsApp. Your taxi will be confirmed after driver availability is checked.",
   "success"
 );
-
-window.location.href = whatsappURL;
-
-
         bookingForm.reset();
-
+window.location.href = whatsappURL;
         // Keep the minimum travel date set to today.
         const dateInput = bookingForm.querySelector('input[name="date"]');
 
